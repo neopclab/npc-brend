@@ -1,0 +1,4 @@
+interface:
+  display_name: "NeoPC · Видеозаставки"
+  short_description: "Сборка и проверка заставок и роликов NeoPC"
+  default_prompt: "Используй $neopc-motion для сборки ролика NeoPC и проверки его обложки."

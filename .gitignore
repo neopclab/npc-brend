@@ -1,0 +1,8 @@
+.work/
+node_modules/
+07-Delivery/*.zip
+!07-Delivery/NeoPC-*.zip
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db

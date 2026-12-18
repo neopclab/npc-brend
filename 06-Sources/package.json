@@ -1,0 +1,17 @@
+{
+  "name": "neopc-media-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local build tools for NeoPC media",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "sharp": "0.35.6",
+    "jszip": "3.10.1"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

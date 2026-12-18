@@ -1,0 +1,1052 @@
+{
+  "cats": {
+    "Подборка": "Media",
+    "Логотипы": "Logos",
+    "Фото": "Photos",
+    "Видео": "Video",
+    "Telegram": "Telegram",
+    "GitHub": "GitHub",
+    "YouTube": "YouTube",
+    "VK": "VK",
+    "Instagram": "Instagram",
+    "X": "X",
+    "Discord": "Discord",
+    "Web": "Web"
+  },
+  "list": [
+    {
+      "name": "Логотип · Цветной",
+      "path": "01-Logos/lockup/NeoPC-lockup-brand.svg",
+      "thumb": "01-Logos/lockup/NeoPC-lockup-brand.svg",
+      "info": "SVG · Вектор",
+      "style": "pad",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 4,
+      "video": false
+    },
+    {
+      "name": "Логотип · Цветной",
+      "path": "01-Logos/lockup/NeoPC-lockup-brand.png",
+      "thumb": "01-Logos/lockup/NeoPC-lockup-brand.png",
+      "info": "PNG · 3000 × 581",
+      "style": "pad",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Логотип · Для светлого фона",
+      "path": "01-Logos/lockup/NeoPC-lockup-light.svg",
+      "thumb": "01-Logos/lockup/NeoPC-lockup-light.svg",
+      "info": "SVG · Вектор",
+      "style": "pad light",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Логотип · Для светлого фона",
+      "path": "01-Logos/lockup/NeoPC-lockup-light.png",
+      "thumb": "01-Logos/lockup/NeoPC-lockup-light.png",
+      "info": "PNG · 3000 × 581",
+      "style": "pad light",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Логотип · Белый",
+      "path": "01-Logos/lockup/NeoPC-lockup-white.svg",
+      "thumb": "01-Logos/lockup/NeoPC-lockup-white.svg",
+      "info": "SVG · Вектор",
+      "style": "pad",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Логотип · Белый",
+      "path": "01-Logos/lockup/NeoPC-lockup-white.png",
+      "thumb": "01-Logos/lockup/NeoPC-lockup-white.png",
+      "info": "PNG · 3000 × 581",
+      "style": "pad",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Логотип · Чёрный",
+      "path": "01-Logos/lockup/NeoPC-lockup-black.svg",
+      "thumb": "01-Logos/lockup/NeoPC-lockup-black.svg",
+      "info": "SVG · Вектор",
+      "style": "pad light",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Логотип · Чёрный",
+      "path": "01-Logos/lockup/NeoPC-lockup-black.png",
+      "thumb": "01-Logos/lockup/NeoPC-lockup-black.png",
+      "info": "PNG · 3000 × 581",
+      "style": "pad light",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Надпись · Цветной",
+      "path": "01-Logos/wordmark/NeoPC-wordmark-brand.svg",
+      "thumb": "01-Logos/wordmark/NeoPC-wordmark-brand.svg",
+      "info": "SVG · Вектор",
+      "style": "pad",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Надпись · Цветной",
+      "path": "01-Logos/wordmark/NeoPC-wordmark-brand.png",
+      "thumb": "01-Logos/wordmark/NeoPC-wordmark-brand.png",
+      "info": "PNG · 3000 × 729",
+      "style": "pad",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 6,
+      "video": false
+    },
+    {
+      "name": "Надпись · Для светлого фона",
+      "path": "01-Logos/wordmark/NeoPC-wordmark-light.svg",
+      "thumb": "01-Logos/wordmark/NeoPC-wordmark-light.svg",
+      "info": "SVG · Вектор",
+      "style": "pad light",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Надпись · Для светлого фона",
+      "path": "01-Logos/wordmark/NeoPC-wordmark-light.png",
+      "thumb": "01-Logos/wordmark/NeoPC-wordmark-light.png",
+      "info": "PNG · 3000 × 729",
+      "style": "pad light",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Надпись · Белый",
+      "path": "01-Logos/wordmark/NeoPC-wordmark-white.svg",
+      "thumb": "01-Logos/wordmark/NeoPC-wordmark-white.svg",
+      "info": "SVG · Вектор",
+      "style": "pad",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Надпись · Белый",
+      "path": "01-Logos/wordmark/NeoPC-wordmark-white.png",
+      "thumb": "01-Logos/wordmark/NeoPC-wordmark-white.png",
+      "info": "PNG · 3000 × 729",
+      "style": "pad",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Надпись · Чёрный",
+      "path": "01-Logos/wordmark/NeoPC-wordmark-black.svg",
+      "thumb": "01-Logos/wordmark/NeoPC-wordmark-black.svg",
+      "info": "SVG · Вектор",
+      "style": "pad light",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Надпись · Чёрный",
+      "path": "01-Logos/wordmark/NeoPC-wordmark-black.png",
+      "thumb": "01-Logos/wordmark/NeoPC-wordmark-black.png",
+      "info": "PNG · 3000 × 729",
+      "style": "pad light",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Знак · Цветной",
+      "path": "01-Logos/mark/NeoPC-mark-brand.svg",
+      "thumb": "01-Logos/mark/NeoPC-mark-brand.svg",
+      "info": "SVG · Вектор",
+      "style": "pad",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Знак · Цветной",
+      "path": "01-Logos/mark/NeoPC-mark-brand.png",
+      "thumb": "01-Logos/mark/NeoPC-mark-brand.png",
+      "info": "PNG · 1600 × 1063",
+      "style": "pad",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Знак · Для светлого фона",
+      "path": "01-Logos/mark/NeoPC-mark-light.svg",
+      "thumb": "01-Logos/mark/NeoPC-mark-light.svg",
+      "info": "SVG · Вектор",
+      "style": "pad light",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Знак · Для светлого фона",
+      "path": "01-Logos/mark/NeoPC-mark-light.png",
+      "thumb": "01-Logos/mark/NeoPC-mark-light.png",
+      "info": "PNG · 1600 × 1063",
+      "style": "pad light",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Знак · Белый",
+      "path": "01-Logos/mark/NeoPC-mark-white.svg",
+      "thumb": "01-Logos/mark/NeoPC-mark-white.svg",
+      "info": "SVG · Вектор",
+      "style": "pad",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Знак · Белый",
+      "path": "01-Logos/mark/NeoPC-mark-white.png",
+      "thumb": "01-Logos/mark/NeoPC-mark-white.png",
+      "info": "PNG · 1600 × 1063",
+      "style": "pad",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Знак · Чёрный",
+      "path": "01-Logos/mark/NeoPC-mark-black.svg",
+      "thumb": "01-Logos/mark/NeoPC-mark-black.svg",
+      "info": "SVG · Вектор",
+      "style": "pad light",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Знак · Чёрный",
+      "path": "01-Logos/mark/NeoPC-mark-black.png",
+      "thumb": "01-Logos/mark/NeoPC-mark-black.png",
+      "info": "PNG · 1600 × 1063",
+      "style": "pad light",
+      "cats": [
+        "Логотипы"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Процессор NeoPC",
+      "path": "02-Photos/chip.png",
+      "thumb": "02-Photos/chip.png",
+      "info": "PNG · 1672 × 941",
+      "style": "",
+      "cats": [
+        "Фото"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Металлический знак",
+      "path": "02-Photos/metal.png",
+      "thumb": "02-Photos/metal.png",
+      "info": "PNG · 1254 × 1254",
+      "style": "",
+      "cats": [
+        "Фото"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Микросхема",
+      "path": "02-Photos/board.png",
+      "thumb": "02-Photos/board.png",
+      "info": "PNG · 1672 × 941",
+      "style": "",
+      "cats": [
+        "Фото"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Видеокарта",
+      "path": "02-Photos/cooling.png",
+      "thumb": "02-Photos/cooling.png",
+      "info": "PNG · 1672 × 941",
+      "style": "",
+      "cats": [
+        "Фото"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Смартфон",
+      "path": "02-Photos/phone.png",
+      "thumb": "02-Photos/phone.png",
+      "info": "PNG · 1672 × 941",
+      "style": "",
+      "cats": [
+        "Фото"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Видеоаватар",
+      "path": "04-Video/avatar/avatar.mp4",
+      "thumb": "04-Video/avatar/avatar.jpg",
+      "info": "MP4 · 640 × 640 · 5,5 с",
+      "style": "",
+      "cats": [
+        "Видео",
+        "Telegram"
+      ],
+      "rank": 9,
+      "video": true
+    },
+    {
+      "name": "Кадр · видеоаватар",
+      "path": "04-Video/avatar/avatar.jpg",
+      "thumb": "04-Video/avatar/avatar.jpg",
+      "info": "JPG · 640 × 640",
+      "style": "",
+      "cats": [
+        "Видео"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Заставка",
+      "path": "04-Video/intro/intro.mp4",
+      "thumb": "04-Video/intro/intro.jpg",
+      "info": "MP4 · 1920 × 1080 · 5,5 с",
+      "style": "",
+      "cats": [
+        "Видео",
+        "YouTube"
+      ],
+      "rank": 3,
+      "video": true
+    },
+    {
+      "name": "Кадр · заставка",
+      "path": "04-Video/intro/intro.jpg",
+      "thumb": "04-Video/intro/intro.jpg",
+      "info": "JPG · 1920 × 1080",
+      "style": "",
+      "cats": [
+        "Видео"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Горизонтальный ролик",
+      "path": "04-Video/promo-wide/promo-wide.mp4",
+      "thumb": "04-Video/promo-wide/promo-wide.jpg",
+      "info": "MP4 · 1920 × 1080 · 11 с",
+      "style": "",
+      "cats": [
+        "Видео",
+        "VK",
+        "YouTube",
+        "Telegram"
+      ],
+      "rank": 7,
+      "video": true
+    },
+    {
+      "name": "Кадр · горизонтальный ролик",
+      "path": "04-Video/promo-wide/promo-wide.jpg",
+      "thumb": "04-Video/promo-wide/promo-wide.jpg",
+      "info": "JPG · 1920 × 1080",
+      "style": "",
+      "cats": [
+        "Видео"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Обложка · 16∶9",
+      "path": "04-Video/promo-wide/promo-wide-cover.jpg",
+      "thumb": "04-Video/promo-wide/promo-wide-cover.jpg",
+      "info": "JPG · 1920 × 1080",
+      "style": "",
+      "cats": [
+        "Видео",
+        "VK",
+        "YouTube",
+        "Telegram"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Вертикальный ролик",
+      "path": "04-Video/promo-story/promo-story.mp4",
+      "thumb": "04-Video/promo-story/promo-story.jpg",
+      "info": "MP4 · 1080 × 1920 · 11 с",
+      "style": "",
+      "cats": [
+        "Видео",
+        "Instagram",
+        "Telegram",
+        "VK"
+      ],
+      "rank": 8,
+      "video": true
+    },
+    {
+      "name": "Кадр · вертикальный ролик",
+      "path": "04-Video/promo-story/promo-story.jpg",
+      "thumb": "04-Video/promo-story/promo-story.jpg",
+      "info": "JPG · 1080 × 1920",
+      "style": "",
+      "cats": [
+        "Видео"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Обложка · 9∶16",
+      "path": "04-Video/promo-story/promo-story-cover.jpg",
+      "thumb": "04-Video/promo-story/promo-story-cover.jpg",
+      "info": "JPG · 1080 × 1920",
+      "style": "",
+      "cats": [
+        "Видео",
+        "Instagram",
+        "Telegram",
+        "VK"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Объёмный аватар",
+      "path": "03-Social/Telegram/avatar-metal.jpg",
+      "thumb": "03-Social/Telegram/avatar-metal.jpg",
+      "info": "JPG · 1024 × 1024",
+      "style": "",
+      "cats": [
+        "Telegram"
+      ],
+      "rank": 2,
+      "video": false
+    },
+    {
+      "name": "Аватар",
+      "path": "03-Social/Telegram/avatar.png",
+      "thumb": "03-Social/Telegram/avatar.png",
+      "info": "PNG · 1024 × 1024",
+      "style": "",
+      "cats": [
+        "Telegram"
+      ],
+      "rank": 5,
+      "video": false
+    },
+    {
+      "name": "Заставка бота",
+      "path": "03-Social/Telegram/bot.jpg",
+      "thumb": "03-Social/Telegram/bot.jpg",
+      "info": "JPG · 640 × 360",
+      "style": "",
+      "cats": [
+        "Telegram"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Публикация · Микросхема",
+      "path": "03-Social/Telegram/post-board.jpg",
+      "thumb": "03-Social/Telegram/post-board.jpg",
+      "info": "JPG · 1080 × 1080",
+      "style": "",
+      "cats": [
+        "Telegram"
+      ],
+      "rank": 11,
+      "video": false
+    },
+    {
+      "name": "Публикация · Видеокарта",
+      "path": "03-Social/Telegram/post-cooling.jpg",
+      "thumb": "03-Social/Telegram/post-cooling.jpg",
+      "info": "JPG · 1080 × 1080",
+      "style": "",
+      "cats": [
+        "Telegram"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Публикация · Смартфон",
+      "path": "03-Social/Telegram/post-phone.jpg",
+      "thumb": "03-Social/Telegram/post-phone.jpg",
+      "info": "JPG · 1080 × 1080",
+      "style": "",
+      "cats": [
+        "Telegram"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "История · Микросхема",
+      "path": "03-Social/Telegram/story-board.jpg",
+      "thumb": "03-Social/Telegram/story-board.jpg",
+      "info": "JPG · 1080 × 1920",
+      "style": "",
+      "cats": [
+        "Telegram"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "История · Видеокарта",
+      "path": "03-Social/Telegram/story-cooling.jpg",
+      "thumb": "03-Social/Telegram/story-cooling.jpg",
+      "info": "JPG · 1080 × 1920",
+      "style": "",
+      "cats": [
+        "Telegram"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "История · Смартфон",
+      "path": "03-Social/Telegram/story-phone.jpg",
+      "thumb": "03-Social/Telegram/story-phone.jpg",
+      "info": "JPG · 1080 × 1920",
+      "style": "",
+      "cats": [
+        "Telegram"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "История",
+      "path": "03-Social/Telegram/story.jpg",
+      "thumb": "03-Social/Telegram/story.jpg",
+      "info": "JPG · 1080 × 1920",
+      "style": "",
+      "cats": [
+        "Telegram"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Приветствие",
+      "path": "03-Social/Telegram/welcome.jpg",
+      "thumb": "03-Social/Telegram/welcome.jpg",
+      "info": "JPG · 1600 × 900",
+      "style": "",
+      "cats": [
+        "Telegram"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Аватар",
+      "path": "03-Social/GitHub/avatar.png",
+      "thumb": "03-Social/GitHub/avatar.png",
+      "info": "PNG · 800 × 800",
+      "style": "",
+      "cats": [
+        "GitHub"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Баннер README",
+      "path": "03-Social/GitHub/readme.jpg",
+      "thumb": "03-Social/GitHub/readme.jpg",
+      "info": "JPG · 1600 × 420",
+      "style": "",
+      "cats": [
+        "GitHub"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Превью с процессором",
+      "path": "03-Social/GitHub/social-chip.jpg",
+      "thumb": "03-Social/GitHub/social-chip.jpg",
+      "info": "JPG · 1280 × 640",
+      "style": "",
+      "cats": [
+        "GitHub"
+      ],
+      "rank": 1,
+      "video": false
+    },
+    {
+      "name": "Превью с логотипом",
+      "path": "03-Social/GitHub/social-logo.jpg",
+      "thumb": "03-Social/GitHub/social-logo.jpg",
+      "info": "JPG · 1280 × 640",
+      "style": "",
+      "cats": [
+        "GitHub"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Объёмный аватар",
+      "path": "03-Social/YouTube/avatar-metal.jpg",
+      "thumb": "03-Social/YouTube/avatar-metal.jpg",
+      "info": "JPG · 800 × 800",
+      "style": "",
+      "cats": [
+        "YouTube"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Аватар",
+      "path": "03-Social/YouTube/avatar.png",
+      "thumb": "03-Social/YouTube/avatar.png",
+      "info": "PNG · 800 × 800",
+      "style": "",
+      "cats": [
+        "YouTube"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Шапка канала",
+      "path": "03-Social/YouTube/channel.jpg",
+      "thumb": "03-Social/YouTube/channel.jpg",
+      "info": "JPG · 2560 × 1440",
+      "style": "",
+      "cats": [
+        "YouTube"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Превью · Микросхема",
+      "path": "03-Social/YouTube/thumbnail-board.jpg",
+      "thumb": "03-Social/YouTube/thumbnail-board.jpg",
+      "info": "JPG · 3840 × 2160",
+      "style": "",
+      "cats": [
+        "YouTube"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Превью · Видеокарта",
+      "path": "03-Social/YouTube/thumbnail-cooling.jpg",
+      "thumb": "03-Social/YouTube/thumbnail-cooling.jpg",
+      "info": "JPG · 3840 × 2160",
+      "style": "",
+      "cats": [
+        "YouTube"
+      ],
+      "rank": 10,
+      "video": false
+    },
+    {
+      "name": "Превью · Смартфон",
+      "path": "03-Social/YouTube/thumbnail-phone.jpg",
+      "thumb": "03-Social/YouTube/thumbnail-phone.jpg",
+      "info": "JPG · 3840 × 2160",
+      "style": "",
+      "cats": [
+        "YouTube"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Водяной знак",
+      "path": "03-Social/YouTube/watermark.png",
+      "thumb": "03-Social/YouTube/watermark.png",
+      "info": "PNG · 512 × 512",
+      "style": "pad",
+      "cats": [
+        "YouTube"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Объёмный аватар",
+      "path": "03-Social/VK/avatar-metal.jpg",
+      "thumb": "03-Social/VK/avatar-metal.jpg",
+      "info": "JPG · 1000 × 1000",
+      "style": "",
+      "cats": [
+        "VK"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Аватар",
+      "path": "03-Social/VK/avatar.png",
+      "thumb": "03-Social/VK/avatar.png",
+      "info": "PNG · 1000 × 1000",
+      "style": "",
+      "cats": [
+        "VK"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Обложка",
+      "path": "03-Social/VK/cover.jpg",
+      "thumb": "03-Social/VK/cover.jpg",
+      "info": "JPG · 1920 × 768",
+      "style": "",
+      "cats": [
+        "VK"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Публикация · Микросхема",
+      "path": "03-Social/VK/post-board.jpg",
+      "thumb": "03-Social/VK/post-board.jpg",
+      "info": "JPG · 1590 × 894",
+      "style": "",
+      "cats": [
+        "VK"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Публикация · Видеокарта",
+      "path": "03-Social/VK/post-cooling.jpg",
+      "thumb": "03-Social/VK/post-cooling.jpg",
+      "info": "JPG · 1590 × 894",
+      "style": "",
+      "cats": [
+        "VK"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Публикация · Смартфон",
+      "path": "03-Social/VK/post-phone.jpg",
+      "thumb": "03-Social/VK/post-phone.jpg",
+      "info": "JPG · 1590 × 894",
+      "style": "",
+      "cats": [
+        "VK"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Публикация",
+      "path": "03-Social/VK/post.jpg",
+      "thumb": "03-Social/VK/post.jpg",
+      "info": "JPG · 1200 × 1200",
+      "style": "",
+      "cats": [
+        "VK"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Объёмный аватар",
+      "path": "03-Social/Instagram/avatar-metal.jpg",
+      "thumb": "03-Social/Instagram/avatar-metal.jpg",
+      "info": "JPG · 1080 × 1080",
+      "style": "",
+      "cats": [
+        "Instagram"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Аватар",
+      "path": "03-Social/Instagram/avatar.png",
+      "thumb": "03-Social/Instagram/avatar.png",
+      "info": "PNG · 1080 × 1080",
+      "style": "",
+      "cats": [
+        "Instagram"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Обложка",
+      "path": "03-Social/Instagram/cover.jpg",
+      "thumb": "03-Social/Instagram/cover.jpg",
+      "info": "JPG · 1080 × 1350",
+      "style": "",
+      "cats": [
+        "Instagram"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Публикация · Микросхема",
+      "path": "03-Social/Instagram/post-board.jpg",
+      "thumb": "03-Social/Instagram/post-board.jpg",
+      "info": "JPG · 1080 × 1350",
+      "style": "",
+      "cats": [
+        "Instagram"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Публикация · Видеокарта",
+      "path": "03-Social/Instagram/post-cooling.jpg",
+      "thumb": "03-Social/Instagram/post-cooling.jpg",
+      "info": "JPG · 1080 × 1350",
+      "style": "",
+      "cats": [
+        "Instagram"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Публикация · Смартфон",
+      "path": "03-Social/Instagram/post-phone.jpg",
+      "thumb": "03-Social/Instagram/post-phone.jpg",
+      "info": "JPG · 1080 × 1350",
+      "style": "",
+      "cats": [
+        "Instagram"
+      ],
+      "rank": 12,
+      "video": false
+    },
+    {
+      "name": "Аватар",
+      "path": "03-Social/X/avatar.png",
+      "thumb": "03-Social/X/avatar.png",
+      "info": "PNG · 400 × 400",
+      "style": "",
+      "cats": [
+        "X"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Шапка профиля",
+      "path": "03-Social/X/header.jpg",
+      "thumb": "03-Social/X/header.jpg",
+      "info": "JPG · 1500 × 500",
+      "style": "",
+      "cats": [
+        "X"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Объёмный аватар",
+      "path": "03-Social/Discord/avatar-metal.jpg",
+      "thumb": "03-Social/Discord/avatar-metal.jpg",
+      "info": "JPG · 512 × 512",
+      "style": "",
+      "cats": [
+        "Discord"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Аватар",
+      "path": "03-Social/Discord/avatar.png",
+      "thumb": "03-Social/Discord/avatar.png",
+      "info": "PNG · 512 × 512",
+      "style": "",
+      "cats": [
+        "Discord"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Баннер сервера",
+      "path": "03-Social/Discord/banner.jpg",
+      "thumb": "03-Social/Discord/banner.jpg",
+      "info": "JPG · 960 × 540",
+      "style": "",
+      "cats": [
+        "Discord"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Иконка · 180",
+      "path": "03-Social/Web/icon-180.png",
+      "thumb": "03-Social/Web/icon-180.png",
+      "info": "PNG · 180 × 180",
+      "style": "",
+      "cats": [
+        "Web"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Иконка · 32",
+      "path": "03-Social/Web/icon-32.png",
+      "thumb": "03-Social/Web/icon-32.png",
+      "info": "PNG · 32 × 32",
+      "style": "",
+      "cats": [
+        "Web"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Иконка · 512",
+      "path": "03-Social/Web/icon-512.png",
+      "thumb": "03-Social/Web/icon-512.png",
+      "info": "PNG · 512 × 512",
+      "style": "",
+      "cats": [
+        "Web"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Иконка · 64",
+      "path": "03-Social/Web/icon-64.png",
+      "thumb": "03-Social/Web/icon-64.png",
+      "info": "PNG · 64 × 64",
+      "style": "",
+      "cats": [
+        "Web"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Превью ссылки",
+      "path": "03-Social/Web/link-preview.jpg",
+      "thumb": "03-Social/Web/link-preview.jpg",
+      "info": "JPG · 1200 × 630",
+      "style": "",
+      "cats": [
+        "Web"
+      ],
+      "rank": 0,
+      "video": false
+    },
+    {
+      "name": "Фон рабочего стола",
+      "path": "03-Social/Web/wallpaper.jpg",
+      "thumb": "03-Social/Web/wallpaper.jpg",
+      "info": "JPG · 2560 × 1440",
+      "style": "",
+      "cats": [
+        "Web"
+      ],
+      "rank": 0,
+      "video": false
+    }
+  ]
+}
