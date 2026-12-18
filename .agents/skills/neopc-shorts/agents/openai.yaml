@@ -1,0 +1,4 @@
+interface:
+  display_name: "NeoPC · Обучающие шортсы"
+  short_description: "Монтаж роликов для YouTube Shorts и Telegram"
+  default_prompt: "Используй $neopc-shorts для нового выпуска на тему обслуживания ПК."

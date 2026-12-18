@@ -1,0 +1,194 @@
+[
+  {
+    "text": "Залили ноутбук или ПК?",
+    "startMs": 0,
+    "endMs": 1200,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Не включайте для проверки. Остерегайтесь\nудара током.",
+    "startMs": 1200,
+    "endMs": 3750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Мокрая вилка или розетка?",
+    "startMs": 3750,
+    "endMs": 5350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Не трогайте технику, кабель и розетку.\nДержитесь подальше от воды.",
+    "startMs": 5350,
+    "endMs": 8750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Как обесточить помещение?",
+    "startMs": 8750,
+    "endMs": 10350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Через сухой щиток, если умеете и пол\nсухой. При сомнениях вызовите электрика.",
+    "startMs": 10350,
+    "endMs": 13750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Вилка и розетка сухие?\nЕсли безопасно, сразу выключите ПК. На",
+    "startMs": 13750,
+    "endMs": 16655,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "сухом полу сухими руками отключите\nпитание.",
+    "startMs": 16655,
+    "endMs": 18750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "А батарея?",
+    "startMs": 18750,
+    "endMs": 20350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Даже без зарядки ноутбук может быть под\nнапряжением. Не вскрывайте его сами.",
+    "startMs": 20350,
+    "endMs": 23750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Промокните капли\nЕсли это безопасно, соберите влагу",
+    "startMs": 23750,
+    "endMs": 26434,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "снаружи сухой салфеткой. Не трясите\nкорпус.",
+    "startMs": 26434,
+    "endMs": 28750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Без фена и риса",
+    "startMs": 28750,
+    "endMs": 30350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Горячий воздух может повредить детали.\nРис не уберёт жидкость из разъёмов.",
+    "startMs": 30350,
+    "endMs": 33750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Сверху сухо. А внутри?\nЖидкость может остаться под",
+    "startMs": 33750,
+    "endMs": 36327,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "микросхемами. Со временем контакты\nокисляются.",
+    "startMs": 36327,
+    "endMs": 38750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Опасен даже один запуск",
+    "startMs": 38750,
+    "endMs": 40350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Влага на плате может вызвать короткое\nзамыкание. Не подключайте зарядку.",
+    "startMs": 40350,
+    "endMs": 43750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Сразу свяжитесь с сервисом",
+    "startMs": 43750,
+    "endMs": 45350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Даже если компьютер работал после\nзалития, плату нужно осмотреть.",
+    "startMs": 45350,
+    "endMs": 48750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Что рассказать мастеру",
+    "startMs": 48750,
+    "endMs": 50350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Что пролили и когда? Пытались ли\nвключать устройство после этого?",
+    "startMs": 50350,
+    "endMs": 53750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "NeoPC",
+    "startMs": 53750,
+    "endMs": 54950,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Не включайте. Передайте на осмотр как\nможно скорее.",
+    "startMs": 54950,
+    "endMs": 57500,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

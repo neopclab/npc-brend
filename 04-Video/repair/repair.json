@@ -1,0 +1,146 @@
+[
+  {
+    "text": "Как проходит ремонт",
+    "startMs": 0,
+    "endMs": 1200,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "От первого обращения до выдачи\nустройства.",
+    "startMs": 1200,
+    "endMs": 3750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Заявка",
+    "startMs": 3750,
+    "endMs": 5350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Расскажите, что случилось и когда\nпоявилась проблема.",
+    "startMs": 5350,
+    "endMs": 8750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Приём техники",
+    "startMs": 8750,
+    "endMs": 10350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Запишем, в каком состоянии устройство и\nчто вы передали вместе с ним.",
+    "startMs": 10350,
+    "endMs": 13750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Диагностика",
+    "startMs": 13750,
+    "endMs": 15350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Осмотрим плату, проверим питание и\nнайдём причину неисправности.",
+    "startMs": 15350,
+    "endMs": 18750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Согласование",
+    "startMs": 18750,
+    "endMs": 20350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Объясним, что нужно сделать. До начала\nремонта согласуем с вами стоимость.",
+    "startMs": 20350,
+    "endMs": 23750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Ремонт",
+    "startMs": 23750,
+    "endMs": 25350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Если неисправность на плате, работаем\nпод микроскопом.",
+    "startMs": 25350,
+    "endMs": 28750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Сборка и тесты",
+    "startMs": 28750,
+    "endMs": 30350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "После сборки проверим работу устройства\nи убедимся, что проблема решена.",
+    "startMs": 30350,
+    "endMs": 33750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Выдача",
+    "startMs": 33750,
+    "endMs": 35350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Сообщим о готовности, расскажем, что\nсделали, и вернём технику.",
+    "startMs": 35350,
+    "endMs": 38750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "NeoPC",
+    "startMs": 38750,
+    "endMs": 39950,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Оставьте заявку на сайте.",
+    "startMs": 39950,
+    "endMs": 42500,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

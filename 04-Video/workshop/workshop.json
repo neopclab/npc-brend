@@ -1,0 +1,130 @@
+[
+  {
+    "text": "Ремонт под микроскопом",
+    "startMs": 0,
+    "endMs": 1250,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "От осмотра платы до проверки под\nнагрузкой.",
+    "startMs": 1250,
+    "endMs": 3750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Оптика",
+    "startMs": 3750,
+    "endMs": 5350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Осматриваем пайку и контакты под\nмикроскопом Sunshine R360 Pro.",
+    "startMs": 5350,
+    "endMs": 8750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Диагностика",
+    "startMs": 8750,
+    "endMs": 10350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Измеряем напряжения и ищем неисправный\nучасток цепи.",
+    "startMs": 10350,
+    "endMs": 13750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Пайка",
+    "startMs": 13750,
+    "endMs": 15350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Для прогрева используем термофен QUICK.\nДля точечной пайки — станцию JABE.",
+    "startMs": 15350,
+    "endMs": 18750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Материалы",
+    "startMs": 18750,
+    "endMs": 20350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Флюсы Sigma Flux X-GEL и V3. Паяльные\nпасты LUOWEI.",
+    "startMs": 20350,
+    "endMs": 23750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Охлаждение",
+    "startMs": 23750,
+    "endMs": 25350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Фазовый термоинтерфейс Honeywell, паста\nGD-3 и термопрокладки Laird и FEHONDA.",
+    "startMs": 25350,
+    "endMs": 28750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Проверка",
+    "startMs": 28750,
+    "endMs": 30350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Собираем устройство и проверяем, как оно\nработает под нагрузкой.",
+    "startMs": 30350,
+    "endMs": 33750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "NeoPC",
+    "startMs": 33750,
+    "endMs": 34950,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Техника снова в строю.",
+    "startMs": 34950,
+    "endMs": 37500,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

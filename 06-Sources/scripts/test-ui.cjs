@@ -12,6 +12,27 @@ const {chromium}=require('playwright'),{pathToFileURL}=require('node:url'),asser
   await page.evaluate(()=>document.fonts.ready)
   const overflow=()=>page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)
   assert.equal(await overflow(),0)
+  if(fs.existsSync('cinema.html')){
+   await page.goto(pathToFileURL('cinema.html').href)
+   await page.evaluate(()=>document.fonts.ready)
+   await page.waitForFunction(()=>document.querySelector('#loop')?.currentTime>0,null,{timeout:8000})
+   assert.equal(await overflow(),0)
+   assert((await page.locator('#loop').evaluate(v=>v.currentSrc)).endsWith(width<710?'bench-mobile.mp4':'bench.mp4'))
+   await page.screenshot({path:'.work/cinema'+width+'.jpg',quality:88})
+   await page.click('#toggle')
+   assert(await page.locator('#loop').evaluate(v=>v.paused))
+   await page.click('#toggle')
+   for(const film of await page.locator('article video').all()){
+    const state=await film.evaluate(async v=>{v.muted=true;await v.play();v.currentTime=v.duration/2;await new Promise(r=>v.addEventListener('seeked',r,{once:true}));v.pause();return [v.duration,v.videoWidth,v.videoHeight]})
+    assert(state[0]>=37.5&&state[1]*state[2]===1920*1080)
+   }
+   await page.emulateMedia({reducedMotion:'reduce'})
+   await page.reload()
+   assert(await page.locator('#loop').evaluate(v=>v.paused))
+   await page.emulateMedia({reducedMotion:'no-preference'})
+   await page.goto(pathToFileURL('index.html').href)
+   console.log('Cinema playback, sizes, pause and reduced motion OK',width)
+  }
   await page.evaluate(()=>Promise.all([...document.querySelectorAll('#grid img')].map(el=>el.decode())))
   await page.screenshot({path:'.work/library'+width+'.jpg',quality:90})
   for(const btn of await page.locator('#tabs button').all()){

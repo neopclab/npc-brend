@@ -1,5 +1,5 @@
 {
-  "images": 81,
+  "images": 94,
   "svg": 12,
   "mp4": [
     {
@@ -32,6 +32,70 @@
       "h": 1920,
       "seconds": 11,
       "frames": 330,
+      "audio": true
+    },
+    {
+      "key": "bench",
+      "w": 1440,
+      "h": 972,
+      "seconds": 15,
+      "frames": 360,
+      "audio": false
+    },
+    {
+      "key": "bench-mobile",
+      "w": 768,
+      "h": 518,
+      "seconds": 15,
+      "frames": 360,
+      "audio": false
+    },
+    {
+      "key": "bench-wide",
+      "w": 1920,
+      "h": 1080,
+      "seconds": 15,
+      "frames": 360,
+      "audio": false
+    },
+    {
+      "key": "workshop",
+      "w": 1920,
+      "h": 1080,
+      "seconds": 37.5,
+      "frames": 900,
+      "audio": true
+    },
+    {
+      "key": "repair",
+      "w": 1920,
+      "h": 1080,
+      "seconds": 42.5,
+      "frames": 1020,
+      "audio": true
+    },
+    {
+      "key": "short-cooling",
+      "w": 1080,
+      "h": 1920,
+      "seconds": 57.5,
+      "frames": 1380,
+      "audio": true
+    },
+    {
+      "key": "short-water",
+      "w": 1080,
+      "h": 1920,
+      "seconds": 57.5,
+      "frames": 1380,
+      "audio": true
+    },
+    {
+      "key": "short-windows",
+      "w": 1080,
+      "h": 1920,
+      "seconds": 57.5,
+      "frames": 1380,
       "audio": true
     }
   ],
@@ -120,6 +184,37 @@
     "03-Social/Web/icon-512.png": "b21d2b46fdc85101976e975a30920c37b3b33a63932fa234029ab4d33d91cc7e",
     "03-Social/Web/icon-64.png": "c5b21c650377e382d4e40bf2fe9eafc79fb71c5e48ee79a392f80083ee7a5b27",
     "03-Social/Web/link-preview.jpg": "8e993aaa0d25edccbf1fc73c7462aab6cc3a5c256029b60f88e08dbe75f684d6",
-    "03-Social/Web/wallpaper.jpg": "8cad413278f840cac0b5a04f14de834e1c3f7d3614a843b8e019dd5449dcb7b6"
+    "03-Social/Web/wallpaper.jpg": "8cad413278f840cac0b5a04f14de834e1c3f7d3614a843b8e019dd5449dcb7b6",
+    "04-Video/bench/bench.mp4": "f41ccef6b8d014fce75113495c56a591efb732083f9afb89c51a021403de88e6",
+    "04-Video/bench/bench.jpg": "a748c71762ff3a4c8d20ddd6d5c1ea54c2fb10254c413cd27dd1310d54d88715",
+    "04-Video/bench/bench.webp": "2ec81a9cc19cd4444754631dae53222caf8f280937385a7e61d125887b336275",
+    "04-Video/bench-mobile/bench-mobile.mp4": "d9c21d03216b941295c5c06fd1d7f445ef66fa8cda87e9d3cfca85a9a490587e",
+    "04-Video/bench-mobile/bench-mobile.jpg": "c043e177c57ca125a366ebe3d3bfbcc5d8c36a6bca1bebad3c9b71fcaa145ce6",
+    "04-Video/bench-mobile/bench-mobile.webp": "c24bb24383ed1b8a12eeaf322303ec245e3f948c6b1645e0fa2cb96d973a4f8c",
+    "04-Video/bench-wide/bench-wide.mp4": "6e0544911c6e70061c728c0edbc6dc0a73b0da831f727c1e73d091f94526d513",
+    "04-Video/bench-wide/bench-wide.jpg": "00cf2a2862376288c02b28dfeed600a6af171e45347831c0c02275d30d070372",
+    "04-Video/workshop/workshop.mp4": "b2a2db80a95d1d316cf95c147eb2002b32aae413416848bafd1436c55781cdf6",
+    "04-Video/workshop/workshop.jpg": "4b3fff69187ec57c51e4ebbbee1c7c63c5f93200b61fd48c27616aeeee4bb695",
+    "04-Video/workshop/workshop.srt": "6edbcdf7049ca7d01b51fd1fa17038449856fc4af43d2ec88e6f190150cd52ef",
+    "04-Video/workshop/workshop.json": "a995c7cc685880c3ec6182a0b8e78aedb1dd9a7218b3b182db297e87a0985918",
+    "04-Video/repair/repair.mp4": "3e3cff4075da4873c46f183efb35cc07afdc7049c365ac691763f6b4887cab0d",
+    "04-Video/repair/repair.jpg": "b75430ada6527181240f0b683c3dca9a88b747839ccd14c1f4de83ea08503b49",
+    "04-Video/repair/repair.srt": "966472f63f459ee777be2753ea340115a48e9860817885fa5e175cfe455a05bd",
+    "04-Video/repair/repair.json": "4f39d02a04d90e8215ae3be3e307eeb013c7ab7d39c3dcdcb8f4346769340f6f",
+    "04-Video/short-cooling/short-cooling.mp4": "bdbf84eed6303da59b95a95257a4e9adad54eed9fdd837ddf3ecab85f4f5ff79",
+    "04-Video/short-cooling/short-cooling.jpg": "6a2e1c8bfcd1e75dd3947291ce92b21896863cff791472e3d1c73261b073501c",
+    "04-Video/short-cooling/short-cooling-cover.jpg": "5d6dadff87e4752cbb1e14899b7f924edace3e4910a2b746dad3ef2823f137ef",
+    "04-Video/short-cooling/short-cooling.srt": "bb4c0af977b34b06e208b35d887fcf3b4dac57d807b55821e3d411b8934bff60",
+    "04-Video/short-cooling/short-cooling.json": "a3f878a2cd784b8299bf402e161d67414d5724dae0e8cc0764ae9dbda411203f",
+    "04-Video/short-water/short-water.mp4": "1b1acbd681c916f9dcb0d9cf4b7fdda3a5d2cb2a4372b1c1d25e07cd36d6e2bd",
+    "04-Video/short-water/short-water.jpg": "275ef3814a6cc83b7fd28b07cc5949c367a1269d27f635697e44f397846c1a0a",
+    "04-Video/short-water/short-water-cover.jpg": "c6515eba0e019bf612770c39d96c80fff3eaece687ffad1945b8b88585fa43bd",
+    "04-Video/short-water/short-water.srt": "b71168bc4c501a422ad675a93d1abe984bcd7cd7e3e14a3332881868bde81dd8",
+    "04-Video/short-water/short-water.json": "2072cda2b8840d8dc37a04cc60fd31a450221489e279e087485bd49d2da94322",
+    "04-Video/short-windows/short-windows.mp4": "5bfa40ed454256b9b287a38fb3417fbef073be777136160fc80adadc7246210d",
+    "04-Video/short-windows/short-windows.jpg": "86692e2e66a5f95c78ad8ce3e8692f48f25b2f70e53e0411f59a4aebeca7c2c5",
+    "04-Video/short-windows/short-windows-cover.jpg": "0bbea80db4df3136b15af5d2afed427ac2399f392d1997eb504ee98319d99975",
+    "04-Video/short-windows/short-windows.srt": "46671fcd8e2c64b9703a967f395f288b0988a2b9a0b3987819e8a9fe08c903a8",
+    "04-Video/short-windows/short-windows.json": "4385733131a7dda8299bab9bbd1b9f181f5e5bad8a3c6f4bcc9fc9bad8321cad"
   }
 }

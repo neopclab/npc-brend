@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Видео NeoPC · Мастерская и шортсы</title>
+<style>
+@font-face{font-family:Tektur;src:url('06-Sources/fonts/tektur.ttf')}@font-face{font-family:Onest;src:url('06-Sources/fonts/onest.ttf')}
+*{box-sizing:border-box}html{color-scheme:dark;background:#080713}body{margin:0 auto;max-width:1370px;padding:0 clamp(16px,5vw,70px);background:radial-gradient(ellipse 67% 690px at 64% 4%,#2f1b5645,transparent);font:16px/1.5 Onest,sans-serif;color:#f6f5ff}
+header,nav,footer,.links,.row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header{padding:26px 0;border-bottom:1px solid #ffffff1c}header img{width:156px;display:block}nav{gap:30px}
+a{color:#e1d5ff;text-decoration:none}a:hover{color:#fff;text-decoration:underline;text-underline-offset:5px}a:focus-visible,button:focus-visible{outline:3px solid #ba9bff;outline-offset:5px}
+section{padding:66px 0 75px;border-bottom:1px solid #ffffff1c}
+h1,h2,h3{font:690 1em/1.05 Tektur,Onest,sans-serif;letter-spacing:-.036em;margin:0;text-wrap:balance}
+h1{font-size:clamp(47px,5.45vw,77px);margin:18px 0 24px}h1 em{font-style:normal;background:linear-gradient(105deg,#ac8cff 10%,#dfccff);color:transparent;background-clip:text}
+h2{font-size:clamp(36px,4vw,57px)}h3{font-size:clamp(22px,2vw,30px);line-height:1.14;margin:6px 0 19px}
+p,footer{color:#c0b9d1}p{max-width:37ch;font-size:18px;margin:0 0 29px}small,.stats{font:640 13px/1.4 Onest,sans-serif;letter-spacing:.09em;color:#c0a4ff;text-transform:uppercase}
+small:before{content:'';display:inline-block;width:25px;height:12px;transform:skewX(-16deg);margin-right:9px;background:repeating-linear-gradient(90deg,#9270fd 0 5px,transparent 5px 9px)}
+.hero{display:grid;grid-template-columns:1fr 1.2fr;align-items:center;gap:40px}
+.frame{position:relative;overflow:hidden;background:#120e22;aspect-ratio:1.48;border:1px solid #c8b5ff4a;border-radius:27px;box-shadow:0 34px 90px #21134c47}
+video{display:block;width:100%;height:auto;object-fit:cover;background:#100c21;border-radius:18px}#loop{height:100%;border-radius:0}
+button{cursor:pointer;font:inherit;color:white}#toggle{position:absolute;right:17px;bottom:17px;display:grid;place-items:center;border-radius:100%;width:46px;height:46px;background:#080717b3;border:1px solid #ffffff47}
+#toggle:after{content:'';width:5px;height:14px;border-inline:4px solid white}
+#toggle[data-paused]:after{height:0;width:0;border:8px solid transparent;border-right:0;border-left:12px solid white;margin-left:4px}
+.btn{display:inline-block;padding:13px 19px;border:1px solid #ac93f657;border-radius:14px;font-weight:600;background:#a78bf217}
+.hero .btn{background:#6b43dc;color:white}.row{margin-bottom:30px}.links{justify-content:flex-start;gap:20px;font-size:15px}
+aside{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:29px;align-items:center;font-size:15px}
+.grid{display:grid;gap:38px 26px;grid-template-columns:repeat(2,minmax(0,1fr))}.vertical{grid-template-columns:repeat(3,minmax(0,1fr))}.vertical video{aspect-ratio:9/16}
+article{display:flex;flex-direction:column;min-width:0}article .links{margin-top:auto}article .links a:first-child{font-weight:700;color:white}.stats{margin-top:20px}
+footer{padding:26px 0 50px;font-size:14px}.sub{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+@media(max-width:870px){.hero{grid-template-columns:1fr}.grid{gap:35px 15px}.links{gap:8px 14px}section{padding-block:44px}nav{gap:18px}.hero p{max-width:50ch}}
+@media(max-width:670px){.grid{grid-template-columns:1fr}.vertical video{max-height:74svh;width:auto;max-width:100%;margin-inline:auto;object-fit:contain}.vertical article{max-width:380px;width:100%;margin-inline:auto}header{padding-block:20px}header img{width:135px}nav{font-size:14px;gap:15px}h1{font-size:clamp(37px,10.45vw,58px)}.hero{gap:26px}p{font-size:16px}.frame{border-radius:19px}.btn{font-size:15px}#toggle{bottom:10px;right:10px;width:40px;height:40px}}
+</style>
+</head>
+<body>
+<header><img src="01-Logos/lockup/NeoPC-lockup-brand.svg" alt="NeoPC"><nav>
+<a href="#shorts">Шортсы</a>
+<a href="#repair">Мастерская</a>
+<a href="#site">Для сайта</a>
+<a href="index.html">Медиатека ↗</a>
+</nav></header>
+<main>
+<section id="site">
+<div class="hero">
+<div><small>Сервисный центр NeoPC</small>
+<h1>Техника снова<br><em>в строю.</em></h1>
+<p>В этом ролике показаны пайка под микроскопом, диагностика платы и проверка охлаждения.</p>
+<a href="04-Video/bench/bench.mp4" class="btn" download>Скачать видео для сайта ↓</a></div>
+<div class="frame">
+<video id="loop" loop muted playsinline preload="none" poster="04-Video/bench/bench.webp" aria-label="Пайка под микроскопом, измерения на плате и проверка охлаждения">
+<source media="(max-width:710px)" src="04-Video/bench-mobile/bench-mobile.mp4" type="video/mp4">
+<source src="04-Video/bench/bench.mp4" type="video/mp4">
+</video>
+<button type="button" id="toggle" data-paused aria-label="Воспроизвести"></button>
+</div></div>
+<aside>
+<a download href="04-Video/bench-mobile/bench-mobile.mp4">Для телефона ↓</a><a download href="04-Video/bench-wide/bench-wide.mp4">Широкий экран 16∶9 ↓</a><a href="04-Video/site.md">Как подключить</a>
+ <a download href="07-Delivery/NeoPC-Homepage.zip">Весь комплект для сайта ↓</a>
+</aside>
+</section>
+<section id="shorts">
+<div class="row"><h2>Шортсы</h2><div class="sub"><a href="04-Video/posts.md">Тексты публикаций</a>
+ <a class="btn" download href="07-Delivery/NeoPC-Shorts.zip">Скачать три выпуска ↓</a>
+</div></div>
+<div class="grid vertical"><article>
+ <video preload="none" playsinline controls aria-label="Почему шумит ноутбук или ПК" width="1080" height="1920" poster="04-Video/short-cooling/short-cooling-cover.jpg" src="04-Video/short-cooling/short-cooling.mp4"></video>
+ <div class="stats">57,5 с &nbsp; / &nbsp; 1080 × 1920</div>
+ <h3>Почему шумит ноутбук или ПК</h3>
+ <div class="links"><a href="04-Video/short-cooling/short-cooling.mp4" download>Видео ↓</a><a href="04-Video/short-cooling/short-cooling-cover.jpg" download>Обложка</a><a href="04-Video/short-cooling/short-cooling.srt" download>SRT</a></div>
+ </article>
+<article>
+ <video preload="none" playsinline controls aria-label="Залили ноутбук или ПК" width="1080" height="1920" poster="04-Video/short-water/short-water-cover.jpg" src="04-Video/short-water/short-water.mp4"></video>
+ <div class="stats">57,5 с &nbsp; / &nbsp; 1080 × 1920</div>
+ <h3>Залили ноутбук или ПК</h3>
+ <div class="links"><a href="04-Video/short-water/short-water.mp4" download>Видео ↓</a><a href="04-Video/short-water/short-water-cover.jpg" download>Обложка</a><a href="04-Video/short-water/short-water.srt" download>SRT</a></div>
+ </article>
+<article>
+ <video preload="none" playsinline controls aria-label="Зачем обновлять Windows" width="1080" height="1920" poster="04-Video/short-windows/short-windows-cover.jpg" src="04-Video/short-windows/short-windows.mp4"></video>
+ <div class="stats">57,5 с &nbsp; / &nbsp; 1080 × 1920</div>
+ <h3>Зачем обновлять Windows</h3>
+ <div class="links"><a href="04-Video/short-windows/short-windows.mp4" download>Видео ↓</a><a href="04-Video/short-windows/short-windows-cover.jpg" download>Обложка</a><a href="04-Video/short-windows/short-windows.srt" download>SRT</a></div>
+ </article></div>
+</section>
+<section id="repair">
+<div class="row"><h2>Мастерская NeoPC</h2>
+ <a class="btn" download href="07-Delivery/NeoPC-Workshop.zip">Скачать обе презентации ↓</a>
+</div><div class="grid"><article>
+ <video preload="none" playsinline controls aria-label="В мастерской NeoPC" width="1920" height="1080" poster="04-Video/workshop/workshop.jpg" src="04-Video/workshop/workshop.mp4"></video>
+ <div class="stats">37,5 с &nbsp; / &nbsp; 1920 × 1080</div>
+ <h3>В мастерской NeoPC</h3>
+ <div class="links"><a href="04-Video/workshop/workshop.mp4" download>Видео ↓</a><a href="04-Video/workshop/workshop.jpg" download>Обложка</a><a href="04-Video/workshop/workshop.srt" download>SRT</a></div>
+ </article>
+<article>
+ <video preload="none" playsinline controls aria-label="Как проходит ремонт" width="1920" height="1080" poster="04-Video/repair/repair.jpg" src="04-Video/repair/repair.mp4"></video>
+ <div class="stats">42,5 с &nbsp; / &nbsp; 1920 × 1080</div>
+ <h3>Как проходит ремонт</h3>
+ <div class="links"><a href="04-Video/repair/repair.mp4" download>Видео ↓</a><a href="04-Video/repair/repair.jpg" download>Обложка</a><a href="04-Video/repair/repair.srt" download>SRT</a></div>
+ </article></div>
+</section>
+</main>
+<footer>Кадры мастерской иллюстративные. В шортсах о пыли и воде есть изображения, созданные с помощью ИИ.<a href="06-Sources/films/credits.md">Источники и лицензии ↗</a></footer>
+<script>
+const loop=document.getElementById('loop'),button=document.getElementById('toggle')
+if(loop){
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+ const update=()=>{button.toggleAttribute('data-paused',loop.paused);button.setAttribute('aria-label',loop.paused?'Воспроизвести':'Пауза')}
+ const play=()=>loop.play().catch(update)
+ loop.addEventListener('play',update);loop.addEventListener('pause',update)
+ button.addEventListener('click',()=>loop.paused?play():loop.pause())
+ reduced.addEventListener('change',()=>{if(reduced.matches)loop.pause()})
+ if(!reduced.matches&&!navigator.connection?.saveData)play()
+}
+for(const player of document.querySelectorAll('article video')){
+ player.addEventListener('play',()=>{for(const v of document.querySelectorAll('video'))if(v!==player&&!v.paused)v.pause()})
+}
+</script>
+</body>
+</html>

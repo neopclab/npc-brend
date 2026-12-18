@@ -1,0 +1,194 @@
+[
+  {
+    "text": "Компьютер стал шумнее?",
+    "startMs": 0,
+    "endMs": 1200,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Как понять, что ноутбук или ПК пора\nпочистить?",
+    "startMs": 1200,
+    "endMs": 3750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Шум под нагрузкой",
+    "startMs": 3750,
+    "endMs": 5350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Во время игры вентиляторы ускоряются.\nСамо по себе это нормально.",
+    "startMs": 5350,
+    "endMs": 8750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "А если шумно даже в покое?",
+    "startMs": 8750,
+    "endMs": 10350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Откройте диспетчер задач. Посмотрите,\nчто сейчас загружает процессор.",
+    "startMs": 10350,
+    "endMs": 13750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Пыль мешает охлаждению",
+    "startMs": 13750,
+    "endMs": 15350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Когда забиты рёбра радиатора, воздуху\nтруднее уносить тепло.",
+    "startMs": 15350,
+    "endMs": 18750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Игра стала тормозить?",
+    "startMs": 18750,
+    "endMs": 20350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "При перегреве процессор может снижать\nчастоту, чтобы остыть.",
+    "startMs": 20350,
+    "endMs": 23750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Ноутбук на одеяле?",
+    "startMs": 23750,
+    "endMs": 25350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Ткань может закрыть воздухозаборники.\nПоставьте ноутбук на твёрдый стол.",
+    "startMs": 25350,
+    "endMs": 28750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Оставьте место для воздуха",
+    "startMs": 28750,
+    "endMs": 30350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Не ставьте корпус ПК вплотную к стене.\nОсвободите решётки вентиляции.",
+    "startMs": 30350,
+    "endMs": 33750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Когда пора в сервис?",
+    "startMs": 33750,
+    "endMs": 35350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "ПК выключается от перегрева? Прекратите\nработу и сдайте его на диагностику.",
+    "startMs": 35350,
+    "endMs": 38750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Что проверяет мастер?",
+    "startMs": 38750,
+    "endMs": 40350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Ищет засоры, проверяет вентиляторы и\nконтакт радиатора с чипом.",
+    "startMs": 40350,
+    "endMs": 43750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Нужна ли новая паста?",
+    "startMs": 43750,
+    "endMs": 45350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Решаем после осмотра. Подбираем материал\nпод конкретную систему охлаждения.",
+    "startMs": 45350,
+    "endMs": 48750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "После чистки снова тестируем",
+    "startMs": 48750,
+    "endMs": 50350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Сравниваем нагрев и шум при той же\nнагрузке, что и до обслуживания.",
+    "startMs": 50350,
+    "endMs": 53750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "NeoPC",
+    "startMs": 53750,
+    "endMs": 54950,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Шум не уходит? Запишитесь на\nдиагностику.",
+    "startMs": 54950,
+    "endMs": 57500,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

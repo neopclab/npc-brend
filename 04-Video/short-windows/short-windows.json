@@ -1,0 +1,194 @@
+[
+  {
+    "text": "Снова нажали «Отложить»?",
+    "startMs": 0,
+    "endMs": 1304,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Что пропускает ваш ПК вместе с\nобновлениями?",
+    "startMs": 1304,
+    "endMs": 3750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Защита от атак",
+    "startMs": 3750,
+    "endMs": 5350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Обновления закрывают уязвимости,\nкоторыми пользуются злоумышленники.",
+    "startMs": 5350,
+    "endMs": 8750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Меньше сбоев",
+    "startMs": 8750,
+    "endMs": 10350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Некоторые обновления исправляют ошибки\nWindows и проблемы совместимости.",
+    "startMs": 10350,
+    "endMs": 13750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Сначала резервная копия",
+    "startMs": 13750,
+    "endMs": 15350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Сохраните документы. Скопируйте важные\nфайлы в облако или на отдельный диск.",
+    "startMs": 15350,
+    "endMs": 18750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Где искать обновления?",
+    "startMs": 18750,
+    "endMs": 20350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Нажмите Win + I и откройте раздел «Центр\nобновления Windows».",
+    "startMs": 20350,
+    "endMs": 23750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Запустите проверку",
+    "startMs": 23750,
+    "endMs": 25350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Нажмите «Проверить наличие обновлений».\nУстановите доступные исправления.",
+    "startMs": 25350,
+    "endMs": 28750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Когда нужна перезагрузка?\nЕсли Windows просит перезагрузку,",
+    "startMs": 28750,
+    "endMs": 31560,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "выберите удобное время и завершите\nустановку.",
+    "startMs": 31560,
+    "endMs": 33750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "А программы?\nПроверьте Microsoft Store. Для остальных",
+    "startMs": 33750,
+    "endMs": 36539,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "программ ищите обновления у\nразработчика.",
+    "startMs": 36539,
+    "endMs": 38750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "А браузер?\nВ Chrome откройте «Справка» → «О",
+    "startMs": 38750,
+    "endMs": 40837,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "браузере Google Chrome». При запросе\nперезапустите браузер.",
+    "startMs": 40837,
+    "endMs": 43750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Баннер просит обновить ПК?\nЭто может быть подделка. Закройте",
+    "startMs": 43750,
+    "endMs": 46405,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "вкладку и проверьте обновления в\nпараметрах Windows.",
+    "startMs": 46405,
+    "endMs": 48750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Обновление не ставится?",
+    "startMs": 48750,
+    "endMs": 50350,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Запишите код ошибки и сделайте снимок\nэкрана. Это поможет с диагностикой.",
+    "startMs": 50350,
+    "endMs": 53750,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "NeoPC",
+    "startMs": 53750,
+    "endMs": 54950,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": "Сохраните памятку и проверьте обновления\nсегодня.",
+    "startMs": 54950,
+    "endMs": 57500,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]
